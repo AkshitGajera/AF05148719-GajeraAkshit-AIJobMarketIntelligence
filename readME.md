@@ -113,7 +113,7 @@ Average Description Length = AVERAGE(Fact_Job_Postings[job_description_length])
 
 ## 👤 Author
 
-* **Name:** [Your Name]
+* **Name:** Gajera Akshit
 * **Course:** M.Sc. Data Science
-* **Institution:** [College Name]
+* **Institution:** DSU
 * **Tools Used:** Microsoft Power BI Desktop, Power Query, DAX
